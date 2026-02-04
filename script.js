@@ -112,7 +112,7 @@ $("backToCover").addEventListener("click", () => {
 // ---------- Secret ----------
 $("secretBtn").addEventListener("click", () => {
   const v = norm($("secretInput").value);
-  if(v === "rea" || v === "baby"){
+  if(v === "rea" || v === "baby" || v === "jaan"){
     $("secretErr").textContent = "";
     showScreen("screen-success");
   } else {
@@ -287,4 +287,5 @@ function burstHearts(){
     setTimeout(() => el.remove(), 1900);
   }
 }
+
 
