@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Love Logic 💘</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+
+  <main class="app">
+    <!-- BOOK / COVER -->
+    <section id="screen-cover" class="screen active">
+      <div class="book">
+        <div class="page left">
+          <div class="paper">
+            <h1>Love Logic</h1>
+            <p class="sub">A tiny proof, in eight steps.</p>
+            <p class="meta">Tap to open</p>
+          </div>
+        </div>
+
+        <div class="page right cover" id="coverPage" role="button" aria-label="Open">
+          <div class="paper coverPaper">
+            <h2>Valentine’s Edition</h2>
+            <p class="sub">Click to begin</p>
+            <div class="seal">💘</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-note">Built with love. No pressure. Just vibes + riddles.</div>
+    </section>
+
+    <!-- SECRET -->
+    <section id="screen-secret" class="screen">
+      <div class="card">
+        <h2>Enter the secret to start 🔐</h2>
+        <p class="hint">Hint: the sweetest thing on the planet</p>
+        <div class="row">
+          <input id="secretInput" type="password" placeholder="enter secret…" autocomplete="off" />
+          <button id="secretBtn" class="primary">Enter</button>
+        </div>
+        <p id="secretErr" class="error"></p>
+        <button id="backToCover" class="ghost">← Back</button>
+      </div>
+    </section>
+
+    <!-- SUCCESS / HER PIC -->
+    <section id="screen-success" class="screen">
+      <div class="card center">
+        <h2 class="pop">Woohoooo you got it right 🎉</h2>
+        <div class="photoWrap">
+          <img src="assets/her.jpeg" alt="Her photo" class="photo" />
+        </div>
+        <div class="divider"></div>
+        <p class="cutie">All these efforts just for this cutie 😍</p>
+        <button id="toQuiz" class="primary">Start the quiz ➜</button>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="screen-quiz" class="screen">
+      <div class="card">
+        <div class="topbar">
+          <div class="pill" id="progressPill">Question 1 / 8</div>
+          <!-- <div class="pill soft" id="acrosticPill">Will · You · Be · My · Valentine? · Yes · I · Would</div> -->
+        </div>
+
+        <h2 id="qTitle">Question 1</h2>
+        <p id="qPrompt" class="hint"></p>
+        <p id="qSentence" class="question"></p>
+
+        <div class="row">
+          <input id="answerInput" type="text" placeholder="type your answer…" autocomplete="off" />
+          <button id="answerBtn" class="primary">Submit</button>
+        </div>
+        <p id="answerErr" class="error"></p>
+
+        <div id="answerMedia" class="media hidden">
+          <img id="answerImg" src="" alt="answer media" />
+          <p id="answerCaption" class="caption"></p>
+          <button id="nextBtn" class="primary">Next ➜</button>
+        </div>
+
+        <button id="restartBtn" class="ghost">Start over</button>
+      </div>
+    </section>
+
+    <!-- TWIST -->
+    <section id="screen-twist" class="screen">
+      <div class="card">
+        <h2>Congratulations 🎉</h2>
+        <p>You answered all the questions.</p>
+        <div class="divider"></div>
+        <p class="twist">
+          But wait… did you think the main question would pop up now?  
+          I already asked you this — and you already said <b>yes</b>.  
+          <span class="soft">Indirectly, honestly, and cleverly 🤭</span>
+        </p>
+        <button id="howBtn" class="primary">Wanna know how? ➜</button>
+      </div>
+    </section>
+
+    <!-- REVEAL -->
+    <section id="screen-reveal" class="screen">
+      <div class="card">
+        <h2>Proof (with highlights) ✅</h2>
+        <p class="hint">Watch the first word of each line…</p>
+
+        <div id="revealList" class="revealList"></div>
+
+        <div class="divider"></div>
+
+        <div class="final">
+          <div class="finalLine" id="final1"></div>
+          <div class="finalLine" id="final2"></div>
+        </div>
+
+        <button id="confettiBtn" class="primary">Q.E.D. 💘</button>
+        <button id="replayBtn" class="ghost">Replay</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- POPUP MODAL -->
+  <div id="popup" class="popup hidden">
+    <div class="popupOverlay"></div>
+    <div class="popupContent">
+      <img src="assets/us.jpeg" alt="To us" class="popupImg" />
+      <p class="popupText">To us and to more of these 🥂</p>
+      <button id="closePopup" class="primary">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
