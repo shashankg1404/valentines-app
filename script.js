@@ -77,7 +77,7 @@ const QUESTIONS = [
     key:"I",
     prompt:"Dream-car riddle (one word):",
     sentence:"I’m the brand we’ll sit in when we’re gooooood in life. What is it?",
-    answers:["porsche","porche","audi"],
+    answers:["porsche","porche","audi","cadillac"],
     media:"assets/porsche.jpg",
     caption:"Manifesting: engaged 🏁"
   },
@@ -287,3 +287,4 @@ function burstHearts(){
     setTimeout(() => el.remove(), 1900);
   }
 }
+
